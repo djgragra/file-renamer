@@ -74,7 +74,7 @@
     }
   },
   "dependencies": {
-    "music-metadata": "^12.2.3"
+    "music-metadata": "^13.10.0"
   },
   "overrides": {
     "tar": "^8.1.1"
